@@ -179,6 +179,23 @@ const NSInteger kClockHeightInPix = 66;
     return self;
 }
 
+- (void)layoutSubviews
+{
+    [super layoutSubviews];
+
+    // our size varies with the screen, so keep the grid of clocks centered within it
+    NSInteger nRowCt = kNumberClocksInDigit / kNumberClocksPerRow;
+    CGFloat fLeftInset = (CGRectGetWidth(self.bounds) - (kNumberClocksPerRow * kClockWidthInPix)) / 2.0;
+    CGFloat fTopInset = (CGRectGetHeight(self.bounds) - (nRowCt * kClockHeightInPix)) / 2.0;
+    [self.analogClocksAr enumerateObjectsUsingBlock:^(TADAnalogClock *currClock, NSUInteger nClockIdx, BOOL *stop) {
+        NSInteger nColIdx = nClockIdx % kNumberClocksPerRow;
+        NSInteger nRowIdx = nClockIdx / kNumberClocksPerRow;
+        currClock.frame = CGRectMake(fLeftInset + (nColIdx * kClockWidthInPix),
+                                     fTopInset + (nRowIdx * kClockHeightInPix),
+                                     kClockWidthInPix, kClockHeightInPix);
+    }];
+}
+
 - (NSInteger)hoursFromTimeString:(NSString *)strTime
 {
     NSAssert(strTime.length == 8, @"ERROR must have exactly formatted string 'HH:mm:ss'");
