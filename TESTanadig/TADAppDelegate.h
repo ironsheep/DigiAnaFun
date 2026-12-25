@@ -10,6 +10,4 @@
 
 @interface TADAppDelegate : UIResponder <UIApplicationDelegate>
 
-@property (strong, nonatomic) UIWindow *window;
-
 @end

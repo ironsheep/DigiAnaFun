@@ -26,6 +26,7 @@
 		DC311B0A18669DE8001BCDB2 /* TADDigit-AnalogClocksController.m in Sources */ = {isa = PBXBuildFile; fileRef = DC311B0918669DE8001BCDB2 /* TADDigit-AnalogClocksController.m */; };
 		DC311B1F1866CD2E001BCDB2 /* UIView+Animate.m in Sources */ = {isa = PBXBuildFile; fileRef = DC311B1E1866CD2E001BCDB2 /* UIView+Animate.m */; };
 		DC3B749A1E062D1E00DD0A5B /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DC3B74991E062D1E00DD0A5B /* Default-568h@2x.png */; };
+		DC5CE0032F00000100DD0A5B /* TADSceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DC5CE0022F00000100DD0A5B /* TADSceneDelegate.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -66,6 +67,8 @@
 		DC311B1D1866CD2E001BCDB2 /* UIView+Animate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIView+Animate.h"; sourceTree = "<group>"; };
 		DC311B1E1866CD2E001BCDB2 /* UIView+Animate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIView+Animate.m"; sourceTree = "<group>"; };
 		DC3B74991E062D1E00DD0A5B /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
+		DC5CE0012F00000100DD0A5B /* TADSceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TADSceneDelegate.h; sourceTree = "<group>"; };
+		DC5CE0022F00000100DD0A5B /* TADSceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TADSceneDelegate.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -128,6 +131,8 @@
 			children = (
 				DC311ADC18668B65001BCDB2 /* TADAppDelegate.h */,
 				DC311ADD18668B65001BCDB2 /* TADAppDelegate.m */,
+				DC5CE0012F00000100DD0A5B /* TADSceneDelegate.h */,
+				DC5CE0022F00000100DD0A5B /* TADSceneDelegate.m */,
 				DC311B1C1866BA4E001BCDB2 /* Storyboard */,
 				DC311AE518668B65001BCDB2 /* TADViewController.h */,
 				DC311AE618668B65001BCDB2 /* TADViewController.m */,
@@ -285,6 +290,7 @@
 				DC311B1F1866CD2E001BCDB2 /* UIView+Animate.m in Sources */,
 				DC311B0A18669DE8001BCDB2 /* TADDigit-AnalogClocksController.m in Sources */,
 				DC311ADE18668B65001BCDB2 /* TADAppDelegate.m in Sources */,
+				DC5CE0032F00000100DD0A5B /* TADSceneDelegate.m in Sources */,
 				DC311ADA18668B65001BCDB2 /* main.m in Sources */,
 				DC311B0718669DC0001BCDB2 /* TADAnalogClock.m in Sources */,
 				DC311AE718668B65001BCDB2 /* TADViewController.m in Sources */,
